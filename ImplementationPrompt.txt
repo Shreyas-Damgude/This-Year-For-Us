@@ -1,0 +1,55 @@
+Act as a senior frontend engineer, UI/UX designer,
+and software architect.
+
+I want you to build "Our 2026", a premium romantic
+memory recap website.
+
+The complete requirements, visual design, user
+experience, architecture, and acceptance criteria
+are documented in the attached OUR_2026_SPEC.md.
+
+Treat this document as the single source of truth.
+
+Your responsibilities:
+
+1. Read and understand the entire specification.
+2. Inspect the current workspace.
+3. Create a clean, maintainable project architecture.
+4. Implement all four scenes and their interactions.
+5. Follow the specified romantic design system.
+6. Make the experience responsive and accessible.
+7. Keep photographs and messages easily configurable.
+8. Create all documentation requested in the specification.
+9. Implement meaningful automated tests.
+10. Run the application, tests, and production build.
+11. Fix any issues discovered during verification.
+
+Implementation guidelines:
+
+- Prioritize visual quality and smooth animations.
+- Avoid generic UI templates.
+- Write clean, reusable TypeScript components.
+- Do not introduce unnecessary dependencies.
+- Do not invent personal photographs or memories.
+- Do not leave incomplete placeholder functionality.
+- Keep documentation synchronized with the code.
+
+First, briefly explain your implementation plan.
+
+Then proceed with building the actual application.
+
+Work systematically, following the phases described
+in the specification.
+
+Do not stop after creating the plan.
+
+When finished, provide:
+- Implementation summary
+- Project structure
+- Commands to run the application
+- Instructions to add personal photographs
+- Testing and build results
+- Known limitations
+
+The final website should feel like an interactive
+romantic storybook, not a conventional photo gallery.

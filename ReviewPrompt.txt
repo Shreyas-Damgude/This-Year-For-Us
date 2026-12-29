@@ -1,0 +1,21 @@
+Review the completed application against
+OUR_2026_SPEC.md.
+
+Act as a senior UI/UX reviewer and frontend engineer.
+
+Identify and fix:
+- Visual inconsistencies
+- Poor animations
+- Responsive layout issues
+- Broken interactions
+- Accessibility problems
+- Performance bottlenecks
+- Missing requirements
+
+Pay special attention to the envelope opening,
+storybook animation, Polaroid gallery,
+cinematic recap, and virtual gift box.
+
+Run relevant tests after making changes.
+
+Preserve all existing working functionality.
