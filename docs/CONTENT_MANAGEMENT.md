@@ -52,6 +52,7 @@ photos: [
 ```
 
 - Use the same steps for every month, changing the folder, filename, and unique `id` to match that photo. The `src` starts with `/memories/` and uses the month folder and exact filename, including its extension.
+- The app automatically prefixes photo paths with the deployment base path, so the same entries work locally and on GitHub Pages.
 - Add multiple photos by adding more objects to that month's `photos` array.
 - Reorder by changing array order; remove a photo by deleting its entry.
 - WebP, AVIF, and JPEG files are suitable. Keep alt text descriptive; do not include personal information unless intentional.
