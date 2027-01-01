@@ -10,13 +10,17 @@ describe('memory content', () => {
   })
 
   it('returns no recap photos for empty months', () => {
-    expect(getRecapPhotos(memories)).toEqual([])
+    const emptyMonths = memories.map((month) => ({ ...month, photos: [] }))
+    expect(getRecapPhotos(emptyMonths)).toEqual([])
   })
 
   it('selects configured photos chronologically', () => {
-    const withPhotos = memories.map((month, index) => index === 1 || index === 11
-      ? { ...month, photos: [{ id: String(index), src: `/photo-${index}.jpg`, alt: `Photo ${index}` }] }
-      : month)
+    const withPhotos = memories.map((month, index) => ({
+      ...month,
+      photos: index === 1 || index === 11
+        ? [{ id: String(index), src: `/photo-${index}.jpg`, alt: `Photo ${index}` }]
+        : [],
+    }))
     expect(getRecapPhotos(withPhotos).map((photo) => photo.id)).toEqual(['1', '11'])
   })
 })

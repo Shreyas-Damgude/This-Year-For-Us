@@ -2,7 +2,7 @@
 
 ## Triggers
 - Envelope flap and letter: opening invitation
-- Book cover: journey entry
+- Invitation: direct transition into January
 - Chapter wrapper: scene changes and chapter index changes
 - Polaroids: hover/focus and lightbox opening
 - Cinematic lines/photos: sequential recap timer

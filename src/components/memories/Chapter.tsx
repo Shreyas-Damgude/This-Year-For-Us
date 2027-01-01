@@ -9,16 +9,16 @@ interface ChapterProps {
   onPrevious: () => void
   onNext: () => void
   isLast: boolean
-  onBackToJourney: () => void
+  onBackToInvitation: () => void
 }
 
-export function Chapter({ month, onPrevious, onNext, isLast, onBackToJourney }: ChapterProps) {
+export function Chapter({ month, onPrevious, onNext, isLast, onBackToInvitation }: ChapterProps) {
   const [lightboxIndex, setLightboxIndex] = useState<number | null>(null)
 
   return (
     <article className={`chapter season-${month.season}`} aria-labelledby={`month-${month.month}`}>
       <header className="chapter-header">
-        <button className="text-button" type="button" onClick={onBackToJourney}>Back to the book</button>
+        <button className="text-button" type="button" onClick={onBackToInvitation}>Back to the invitation</button>
         <p className="chapter-count">Chapter {String(month.month).padStart(2, '0')} · 2026</p>
         <h1 id={`month-${month.month}`}>{month.name}</h1>
         <h2>{month.chapterTitle}</h2>

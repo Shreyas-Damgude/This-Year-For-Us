@@ -1,9 +1,9 @@
 # Our 2026
 
-A polished, romantic twelve-month memory recap built as a static React storybook.
+A polished, romantic twelve-month memory recap built as a static React experience.
 
 ## Features
-- Interactive invitation envelope and book opening
+- Interactive invitation envelope leading into the monthly memories
 - Twelve ordered, editable monthly chapters
 - Accessible photo lightbox with keyboard controls
 - Cinematic recap, gift box, final letter, and 2027 promise
@@ -32,7 +32,7 @@ npm run preview
 For a first Playwright run, install Chromium with `npx playwright install chromium`.
 
 ## Project structure
-- `src/scenes` — four top-level visitor scenes
+- `src/scenes` — invitation, monthly chapters, and finale scenes
 - `src/components` — envelope, book, memory, finale, and common components
 - `src/data` — editable memories, letters, and site settings
 - `src/utils` — validation and recap selection
