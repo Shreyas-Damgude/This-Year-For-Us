@@ -15,4 +15,4 @@ export interface MonthMemory {
   photos: MemoryPhoto[]
 }
 
-export type Scene = 'invitation' | 'journey' | 'chapters' | 'finale'
+export type Scene = 'invitation' | 'chapters' | 'finale'

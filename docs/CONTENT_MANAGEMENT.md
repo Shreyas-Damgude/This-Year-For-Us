@@ -19,9 +19,27 @@ interface MonthMemory {
 Keep the 12 entries ordered from month 1 to 12. Chapter names and captions may be edited directly.
 
 ## Photos
-Create a folder for the month under `public/memories/`, for example `public/memories/july/`.
+Put photos in the matching folder under `public/memories/`. The month folders are:
+
+| Month | Folder |
+| --- | --- |
+| January | `public/memories/january/` |
+| February | `public/memories/february/` |
+| March | `public/memories/march/` |
+| April | `public/memories/april/` |
+| May | `public/memories/may/` |
+| June | `public/memories/june/` |
+| July | `public/memories/july/` |
+| August | `public/memories/august/` |
+| September | `public/memories/september/` |
+| October | `public/memories/october/` |
+| November | `public/memories/november/` |
+| December | `public/memories/december/` |
+
+For each photo, copy its image file into that month's folder, then add an entry to the matching month's `photos` array in `src/data/memories.ts`. For example, after copying `bike-ride.webp` into `public/memories/july/`:
 
 ```ts
+// In July's entry in src/data/memories.ts
 photos: [
   {
     id: 'july-bike-ride',
@@ -33,11 +51,12 @@ photos: [
 ]
 ```
 
-- Reorder by changing array order.
-- Remove by deleting the entry.
-- Add by adding a new entry and copying a WebP/AVIF/JPEG file into the folder.
-- Keep alt text descriptive; do not include personal information unless intentional.
-- Keep the same public-path format shown above.
+- Use the same steps for every month, changing the folder, filename, and unique `id` to match that photo. The `src` starts with `/memories/` and uses the month folder and exact filename, including its extension.
+- Add multiple photos by adding more objects to that month's `photos` array.
+- Reorder by changing array order; remove a photo by deleting its entry.
+- WebP, AVIF, and JPEG files are suitable. Keep alt text descriptive; do not include personal information unless intentional.
+
+Each month's array starts empty (`photos: []`), so months without entries show the empty-month message. Add photos to each month separately; files placed in a folder do not appear automatically.
 
 ## Letters and labels
 Edit `src/data/messages.ts`. Preserve `\n\n` to separate paragraphs.

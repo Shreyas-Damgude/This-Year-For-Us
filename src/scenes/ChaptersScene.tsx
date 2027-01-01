@@ -6,10 +6,10 @@ import { getChronologicalMonths } from '../utils/memories'
 interface ChaptersSceneProps {
   initialIndex: number
   onFinale: () => void
-  onBackToJourney: () => void
+  onBackToInvitation: () => void
 }
 
-export function ChaptersScene({ initialIndex, onFinale, onBackToJourney }: ChaptersSceneProps) {
+export function ChaptersScene({ initialIndex, onFinale, onBackToInvitation }: ChaptersSceneProps) {
   const [index, setIndex] = useState(initialIndex)
   const months = getChronologicalMonths(memories)
 
@@ -30,7 +30,7 @@ export function ChaptersScene({ initialIndex, onFinale, onBackToJourney }: Chapt
         onPrevious={previous}
         onNext={next}
         isLast={index === months.length - 1}
-        onBackToJourney={onBackToJourney}
+        onBackToInvitation={onBackToInvitation}
       />
     </section>
   )

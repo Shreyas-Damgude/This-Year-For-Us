@@ -90,27 +90,6 @@ img { display: block; max-width: 100%; }
 .text-button { border:0; background:transparent; color:var(--burgundy); text-decoration:underline; min-height:44px; }
 .icon-button { width:48px; height:48px; border-radius:50%; border:1px solid rgba(255,255,255,.25); background:rgba(255,255,255,.12); color:inherit; display:grid; place-items:center; }
 
-.journey-scene { display:grid; place-items:center; background:radial-gradient(circle at 50% 45%, #d1ae72 0, #8a6542 58%, #4e352c 100%); padding:48px 20px; }
-.journey { min-height:680px; display:flex; flex-direction:column; align-items:center; justify-content:center; perspective:1400px; }
-.storybook { width:min(78vw,520px); height:620px; position:relative; cursor:pointer; transform-style:preserve-3d; }
-.book-cover, .book-pages { position:absolute; inset:0; border-radius:8px 18px 18px 8px; }
-.book-cover {
-  z-index:2; display:flex; flex-direction:column; align-items:center; justify-content:center; text-align:center;
-  color:#f9ead1; background:linear-gradient(135deg,#694049,#4f3038); border:10px solid #7d5557;
-  box-shadow:18px 24px 50px rgba(30,14,16,.42), inset 0 0 0 3px #c6a66b;
-  transform-origin:left; transition:transform 1100ms cubic-bezier(.22,1,.36,1);
-}
-.storybook.is-open .book-cover { transform:rotateY(-155deg); }
-.book-border { position:absolute; inset:24px; border:1px solid rgba(198,166,107,.7); }
-.book-kicker { text-transform:uppercase; letter-spacing:.24em; font-size:.66rem; }
-.book-cover h1 { font:600 clamp(3.2rem,10vw,5.4rem)/1 var(--serif); margin:.15em 0; }
-.book-subtitle { width:75%; font:500 1.1rem/1.5 var(--serif); }
-.book-heart { font-size:1.4rem; margin-top:1.2rem; }
-.book-pages { background:#fff8e9; display:grid; place-items:center; padding:70px; color:var(--burgundy); box-shadow:18px 24px 50px rgba(30,14,16,.3); }
-.book-pages p { font:500 1.4rem/1.7 var(--serif); text-align:center; }
-.journey-copy { text-align:center; color:#fff5df; max-width:560px; margin-top:-35px; position:relative; z-index:5; }
-.journey-copy p { font:500 1.25rem/1.6 var(--serif); }
-
 .chapters-scene { background:var(--ivory); }
 .chapter { min-height:100vh; padding:32px clamp(18px,5vw,72px) 48px; position:relative; }
 .chapter::before { content:''; position:absolute; inset:0; z-index:-1; opacity:.32; background:radial-gradient(circle at 10% 10%, var(--chapter-accent,#f7dde2), transparent 22rem); }
@@ -181,8 +160,6 @@ img { display: block; max-width: 100%; }
   .invitation h1 { margin-bottom:1.5rem; }
   .envelope { width:min(88vw,440px); height:280px; margin-top:50px; }
   .letter { height:245px; padding:24px 22px; }
-  .storybook { width:min(88vw,380px); height:500px; }
-  .book-pages { padding:40px; }
   .chapter { padding:26px 14px 40px; }
   .chapter-header .text-button { position:static; }
   .chapter-header h1 { font-size:3.6rem; }

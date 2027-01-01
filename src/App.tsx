@@ -1,7 +1,6 @@
 import { useState } from 'react'
 import { AnimatePresence, motion } from 'motion/react'
 import { InvitationScene } from './scenes/InvitationScene'
-import { JourneyScene } from './scenes/JourneyScene'
 import { ChaptersScene } from './scenes/ChaptersScene'
 import { FinaleScene } from './scenes/FinaleScene'
 import type { Scene } from './types'
@@ -25,13 +24,12 @@ export default function App() {
           exit={{ opacity: 0 }}
           transition={{ duration: 0.55 }}
         >
-          {scene === 'invitation' && <InvitationScene onBegin={() => setScene('journey')} />}
-          {scene === 'journey' && <JourneyScene onBegin={() => goToChapter(0)} />}
+          {scene === 'invitation' && <InvitationScene onBegin={() => goToChapter(0)} />}
           {scene === 'chapters' && (
             <ChaptersScene
               initialIndex={chapter}
               onFinale={() => setScene('finale')}
-              onBackToJourney={() => setScene('journey')}
+              onBackToInvitation={() => setScene('invitation')}
             />
           )}
           {scene === 'finale' && (
